@@ -3,10 +3,10 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "agent-skill-sync"
+name = "agent-skill-sync-cli"
 version = "0.4.0"
-description = "Sync AI agent SKILL.md files from GitHub into many folders, with commit pins, hash verification, and per-target state."
-readme = "README.md"
+description = "Sync AI agent skills from GitHub into many workspaces, with commit pinning, hash verification, and per-target state."
+readme = "README.en.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
 keywords = ["ai-agents", "agent-skills", "github", "sync", "cli"]
@@ -21,6 +21,7 @@ classifiers = [
 [project.urls]
 Homepage = "https://github.com/yiaw/agent-skill-sync"
 Issues = "https://github.com/yiaw/agent-skill-sync/issues"
+Changelog = "https://github.com/yiaw/agent-skill-sync/blob/main/CHANGELOG.md"
 
 [project.scripts]
 agent-skill-sync = "agent_skill_sync:main"

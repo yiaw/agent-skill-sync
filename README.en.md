@@ -1,6 +1,6 @@
 # agent-skill-sync
 
-[Indonesian](README.md) · [English](README.en.md)
+[Overview](README.md) · [Detailed guide](README.en.md)
 
 Sync AI agent skills from GitHub repositories into many
 `custom-skills/` folders at once, so every agent runs the same,
@@ -12,14 +12,19 @@ stay identical everywhere, including each skill's `references/` folder.
 Pure Python standard library, no runtime dependencies.
 Requires Python 3.9 or newer.
 
+![agent-skill-sync demo: sync a skill from GitHub, then check shows it is up to date](https://raw.githubusercontent.com/yiaw/agent-skill-sync/main/docs/demo.svg)
+
+Real output from 18 Dec 2026, not a mockup: one `sync` command
+installs the skill, the `check` after it proves it is current.
+
 ## Install
 
 Not on PyPI yet. Install straight from GitHub:
 
 ```bash
-pipx install git+https://github.com/Dikri-Shadow/agent-skill-sync
+pipx install git+https://github.com/yiaw/agent-skill-sync
 # or
-pip install git+https://github.com/Dikri-Shadow/agent-skill-sync
+pip install git+https://github.com/yiaw/agent-skill-sync
 agent-skill-sync --version
 ```
 

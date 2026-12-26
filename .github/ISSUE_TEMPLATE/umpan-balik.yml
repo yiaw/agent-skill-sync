@@ -1,7 +1,7 @@
 name: Umpan balik pemakaian
 description: Sudah coba agent-skill-sync? Ceritakan hasilnya, termasuk yang membingungkan.
 title: "[umpan balik] "
-labels: ["umpan balik"]
+labels: ["question"]
 body:
   - type: markdown
     attributes:

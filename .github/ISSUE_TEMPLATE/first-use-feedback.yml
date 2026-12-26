@@ -1,0 +1,51 @@
+name: First-use feedback
+description: Tried agent-skill-sync? Tell us what happened, including what was confusing.
+title: "[feedback] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying it. Short answers are fine; the most helpful
+        part is what was confusing or failed. Issues in English or
+        Indonesian are both welcome.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode you tried
+      options:
+        - check (quick mode, no config file)
+        - status
+        - sync
+        - config file
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      description: Paste the command. Remove any token or private data first.
+      placeholder: agent-skill-sync check --repo obra/superpowers --skill brainstorming
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: The output you saw, or the full error message. Include the exit code if you know it (0 up to date, 1 update available, 2 error).
+    validations:
+      required: true
+  - type: textarea
+    id: confusing
+    attributes:
+      label: Most confusing part
+      description: A step, term, or output that was unclear. If none, write none.
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and Python version
+      placeholder: "Windows 11, Python 3.12"
+    validations:
+      required: false

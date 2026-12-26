@@ -4,6 +4,29 @@ Semua perubahan penting dicatat di sini. Format mengikuti
 [Keep a Changelog](https://keepachangelog.com/id/1.1.0/), versi mengikuti
 [Semantic Versioning](https://semver.org/lang/id/).
 
+## [Belum rilis]
+
+### Ditambah
+
+- Demo visual `docs/demo.svg` di dua README: keluaran nyata sync lalu
+  check, bukan mockup.
+- Metadata paket siap PyPI: README paket bahasa Inggris, deskripsi
+  Inggris, tautan Changelog. Nama distribusi `agent-skill-sync-cli`
+  karena `agent-skill-sync` di PyPI sudah dipakai proyek lain;
+  perintah konsol tetap `agent-skill-sync`. Belum terbit di PyPI.
+- `CONTRIBUTING.md` bahasa Inggris: laporan pemakaian pertama lewat
+  template issue, perintah tes, aturan tanpa dependensi, dan catatan
+  jujur pesan CLI masih bahasa Indonesia.
+- Template issue umpan balik bahasa Inggris
+  (`.github/ISSUE_TEMPLATE/first-use-feedback.yml`) di samping yang
+  bahasa Indonesia, dan label kedua template diganti `question`
+  karena label lama tidak ada di repo sehingga tidak akan terpasang.
+- Workflow CI GitHub Actions (`.github/workflows/ci.yml`): tes yang
+  sama di Python 3.9 sampai 3.13 pada tiap push dan pull request,
+  izin token dibatasi `contents: read`.
+- Semua tautan repo di README, metadata paket, dan demo diperbarui ke
+  username GitHub baru `yiaw`.
+
 ## [0.4.0] - 2026-12-16
 
 ### Ditambah
