@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" alt="Logo agent-skill-sync" width="96"></p>
+
 # agent-skill-sync
 
 [Bahasa Indonesia](README.md) · [English](README.en.md)
