@@ -26,6 +26,10 @@ Semua perubahan penting dicatat di sini. Format mengikuti
   izin token dibatasi `contents: read`.
 - Semua tautan repo di README, metadata paket, dan demo diperbarui ke
   username GitHub baru `yiaw`.
+- Jalur terbit PyPI disiapkan: workflow `publish.yml` memakai Trusted
+  Publishing (OIDC) saat rilis GitHub diterbitkan, tanpa token PyPI
+  tersimpan, plus `RELEASING.md` berisi setup pending publisher satu
+  kali. Paketnya sendiri belum terbit di PyPI.
 
 ## [0.4.0] - 2026-12-16
 
