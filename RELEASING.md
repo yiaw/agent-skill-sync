@@ -1,8 +1,7 @@
-# Releasing skilos-cli to PyPI
+# Releasing skilos to PyPI
 
-The package is not on PyPI yet. The distribution name is
-`skilos-cli` (the name `skilos` already belongs to
-an unrelated project); the console command stays `skilos`.
+The package is not on PyPI yet. The distribution name and the
+console command are both `skilos`.
 
 Publishing uses PyPI Trusted Publishing (OIDC) via
 `.github/workflows/publish.yml`, so no PyPI token is ever stored in
@@ -13,7 +12,7 @@ this repo or in GitHub secrets.
 1. Create a PyPI account and enable two-factor authentication.
 2. On PyPI, open **Account settings → Publishing** and add a *pending
    publisher* with exactly these values:
-   - PyPI project name: `skilos-cli`
+   - PyPI project name: `skilos`
    - Owner: `yiaw`
    - Repository name: `skilos`
    - Workflow name: `publish.yml`
@@ -33,7 +32,7 @@ this repo or in GitHub secrets.
 5. Verify from a clean environment:
 
    ```bash
-   pipx install skilos-cli
+   pipx install skilos
    skilos --version
    ```
 
