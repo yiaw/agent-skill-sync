@@ -6,14 +6,18 @@ Semua perubahan penting dicatat di sini. Format mengikuti
 
 ## [Belum rilis]
 
+### Diubah
+
+- Nama proyek menjadi **skilos** (sebelumnya agent-skill-sync):
+  repo, modul `skilos.py`, perintah konsol `skilos`, dan nama
+  distribusi PyPI `skilos`. Alamat repo lama otomatis redirect.
+
 ### Ditambah
 
 - Demo visual `docs/demo.svg` di dua README: keluaran nyata sync lalu
   check, bukan mockup.
 - Metadata paket siap PyPI: README paket bahasa Inggris, deskripsi
-  Inggris, tautan Changelog. Nama distribusi `agent-skill-sync-cli`
-  karena `agent-skill-sync` di PyPI sudah dipakai proyek lain;
-  perintah konsol tetap `agent-skill-sync`. Belum terbit di PyPI.
+  Inggris, tautan Changelog. Belum terbit di PyPI.
 - `CONTRIBUTING.md` bahasa Inggris: laporan pemakaian pertama lewat
   template issue, perintah tes, aturan tanpa dependensi, dan catatan
   jujur pesan CLI masih bahasa Indonesia.
@@ -43,7 +47,7 @@ Semua perubahan penting dicatat di sini. Format mengikuti
   dan dilaporkan sebagai `dihapus` di diff dan `--dry-run`. File
   buatan pengguna yang tidak tercatat di state tidak pernah disentuh.
 - Paket install: `pyproject.toml` dengan perintah konsol
-  `agent-skill-sync`, bisa dipasang dari GitHub lewat pip atau pipx.
+  `skilos`, bisa dipasang dari GitHub lewat pip atau pipx.
   Belum terbit di PyPI.
 - `README.en.md`, dokumentasi bahasa Inggris.
 - `examples/cek-update.sh`: pembungkus `check` buat cron, diam kalo

@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-import agent_skill_sync as ass
+import skilos as ass
 
 PIN = "a" * 40
 AKAR = Path(__file__).resolve().parent.parent
@@ -118,9 +118,9 @@ class TestHapusUsang(unittest.TestCase):
 class TestPaket(unittest.TestCase):
     def test_pyproject_console_script_dan_versi_cocok(self):
         isi = (AKAR / "pyproject.toml").read_text(encoding="utf-8")
-        self.assertIn('agent-skill-sync = "agent_skill_sync:main"', isi)
+        self.assertIn('skilos = "skilos:main"', isi)
         self.assertIn(f'version = "{ass.__version__}"', isi)
-        self.assertIn('py-modules = ["agent_skill_sync"]', isi)
+        self.assertIn('py-modules = ["skilos"]', isi)
 
 
 if __name__ == "__main__":

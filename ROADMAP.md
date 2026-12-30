@@ -1,6 +1,6 @@
 # Roadmap
 
-Arah pengembangan agent-skill-sync. Urutan bisa berubah mengikuti
+Arah pengembangan skilos. Urutan bisa berubah mengikuti
 kebutuhan nyata, bukan janji tanggal.
 
 ## Sudah jalan
@@ -15,7 +15,7 @@ kebutuhan nyata, bukan janji tanggal.
 - [x] `GITHUB_TOKEN` opsional dari environment buat batas rate (0.3.0)
 - [x] Pin versi ke SHA commit penuh, konfigurasi dan `--pin` (0.4.0)
 - [x] Hapus file usang yang tercatat di state, file pengguna aman (0.4.0)
-- [x] Paket install dari GitHub lewat pip/pipx, perintah `agent-skill-sync` (0.4.0)
+- [x] Paket install dari GitHub lewat pip/pipx, perintah `skilos` (0.4.0)
 - [x] README bahasa Inggris (0.4.0)
 
 ## Berikutnya
@@ -23,7 +23,7 @@ kebutuhan nyata, bukan janji tanggal.
 - [ ] Repo privat teruji dengan token environment.
 - [ ] Verifikasi tanda tangan atau checksum rilis sumber kalo repo
       sumber menyediakannya.
-- [ ] Terbit di PyPI biar bisa `pip install agent-skill-sync` tanpa URL git.
+- [ ] Terbit di PyPI biar bisa `pip install skilos` tanpa URL git.
 - [ ] Mode watch ringan buat pengembangan skill lokal.
 
 ## Prinsip yang tidak berubah

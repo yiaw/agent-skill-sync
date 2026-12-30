@@ -1,4 +1,4 @@
-# agent-skill-sync
+# skilos
 
 [Overview](README.md) · [Detailed guide](README.en.md)
 
@@ -12,7 +12,7 @@ stay identical everywhere, including each skill's `references/` folder.
 Pure Python standard library, no runtime dependencies.
 Requires Python 3.9 or newer.
 
-![agent-skill-sync demo: sync a skill from GitHub, then check shows it is up to date](https://raw.githubusercontent.com/yiaw/agent-skill-sync/main/docs/demo.svg)
+![skilos demo: sync a skill from GitHub, then check shows it is up to date](https://raw.githubusercontent.com/yiaw/skilos/main/docs/demo.svg)
 
 Real output from 18 Dec 2026, not a mockup: one `sync` command
 installs the skill, the `check` after it proves it is current.
@@ -22,10 +22,10 @@ installs the skill, the `check` after it proves it is current.
 Not on PyPI yet. Install straight from GitHub:
 
 ```bash
-pipx install git+https://github.com/yiaw/agent-skill-sync
+pipx install git+https://github.com/yiaw/skilos
 # or
-pip install git+https://github.com/yiaw/agent-skill-sync
-agent-skill-sync --version
+pip install git+https://github.com/yiaw/skilos
+skilos --version
 ```
 
 ## Try it in a minute, no config file
@@ -35,14 +35,14 @@ Check whether the `brainstorming` skill from
 update, without changing any file:
 
 ```bash
-agent-skill-sync check --repo obra/superpowers --skill brainstorming
+skilos check --repo obra/superpowers --skill brainstorming
 ```
 
 Exit code `1` means an update is available, `0` means up to date,
 `2` means error. Install it into your `custom-skills/` folder:
 
 ```bash
-agent-skill-sync sync --repo obra/superpowers \
+skilos sync --repo obra/superpowers \
   --skill brainstorming --skill writing-plans \
   --target custom-skills --include-references
 ```
@@ -60,11 +60,11 @@ folders:
 
 ```bash
 cp skills.example.json skills.json
-agent-skill-sync check --config skills.json          # update check, writes nothing
-agent-skill-sync status --config skills.json         # installed vs latest
-agent-skill-sync sync --config skills.json --dry-run # per-file hash diff
-agent-skill-sync sync --config skills.json           # download and save state
-agent-skill-sync status --config skills.json --json  # machine-readable
+skilos check --config skills.json          # update check, writes nothing
+skilos status --config skills.json         # installed vs latest
+skilos sync --config skills.json --dry-run # per-file hash diff
+skilos sync --config skills.json           # download and save state
+skilos status --config skills.json --json  # machine-readable
 ```
 
 Each source accepts `repo` (`owner/name`), `branch`, `skills_path`,

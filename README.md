@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" alt="agent-skill-sync logo" width="96"></p>
+<p align="center"><img src="assets/logo.svg" alt="skilos logo" width="96"></p>
 
-# agent-skill-sync
+# skilos
 
 Sync AI agent SKILL.md files from GitHub repositories into many `custom-skills/` folders, with hash verification and update checks.
 
@@ -14,7 +14,7 @@ Born from a real need: many agents, one shared skill set, installed uniformly ev
 - Sync one or more skills into a target folder, optionally with references
 - Hash verification so updates are detected, not guessed
 
-![agent-skill-sync demo: sync a skill from GitHub, then check shows it is up to date](docs/demo.svg)
+![skilos demo: sync a skill from GitHub, then check shows it is up to date](docs/demo.svg)
 
 Real output from 18 Dec 2026, not a mockup: one `sync` command
 installs the skill, and the `check` after it proves it is current.
@@ -26,10 +26,10 @@ pinning, pruning, and scheduled update checks.
 Not on PyPI yet. Install from GitHub:
 
 ```bash
-pipx install git+https://github.com/yiaw/agent-skill-sync
+pipx install git+https://github.com/yiaw/skilos
 # or
-pip install git+https://github.com/yiaw/agent-skill-sync
-agent-skill-sync --version
+pip install git+https://github.com/yiaw/skilos
+skilos --version
 ```
 
 ## Usage
@@ -37,15 +37,15 @@ agent-skill-sync --version
 Check for an update in one minute, no configuration:
 
 ```bash
-git clone https://github.com/yiaw/agent-skill-sync
-cd agent-skill-sync
-python3 agent_skill_sync.py check --repo obra/superpowers --skill brainstorming
+git clone https://github.com/yiaw/skilos
+cd skilos
+python3 skilos.py check --repo obra/superpowers --skill brainstorming
 ```
 
 Exit code 1 means an update is available, 0 means up to date, 2 means error. Install skills into your folder:
 
 ```bash
-python3 agent_skill_sync.py sync --repo obra/superpowers \
+python3 skilos.py sync --repo obra/superpowers \
   --skill brainstorming --skill writing-plans \
   --target custom-skills --include-references
 ```

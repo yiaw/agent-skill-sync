@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-import agent_skill_sync as ass
+import skilos as ass
 
 
 def tulis_config(tmp, sources=None):

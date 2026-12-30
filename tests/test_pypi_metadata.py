@@ -31,7 +31,7 @@ class TestPypiMetadata(unittest.TestCase):
     def test_tautan_lengkap(self):
         urls = self.project["project_urls"] if "project_urls" in self.project else self.project["urls"]
         for kunci in ("Homepage", "Issues", "Changelog"):
-            self.assertTrue(urls[kunci].startswith("https://github.com/yiaw/agent-skill-sync"))
+            self.assertTrue(urls[kunci].startswith("https://github.com/yiaw/skilos"))
 
     def test_tidak_ada_pola_token(self):
         isi = (ROOT / "pyproject.toml").read_text(encoding="utf-8")

@@ -1,5 +1,5 @@
 name: Umpan balik pemakaian
-description: Sudah coba agent-skill-sync? Ceritakan hasilnya, termasuk yang membingungkan.
+description: Sudah coba skilos? Ceritakan hasilnya, termasuk yang membingungkan.
 title: "[umpan balik] "
 labels: ["question"]
 body:
@@ -23,7 +23,7 @@ body:
     attributes:
       label: Perintah yang dijalankan
       description: Tempel perintahnya. Hapus token atau data pribadi kalau ada.
-      placeholder: python3 agent_skill_sync.py check --repo obra/superpowers --skill brainstorming
+      placeholder: python3 skilos.py check --repo obra/superpowers --skill brainstorming
     validations:
       required: true
   - type: textarea

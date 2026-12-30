@@ -1,5 +1,5 @@
 name: First-use feedback
-description: Tried agent-skill-sync? Tell us what happened, including what was confusing.
+description: Tried skilos? Tell us what happened, including what was confusing.
 title: "[feedback] "
 labels: ["question"]
 body:
@@ -25,7 +25,7 @@ body:
     attributes:
       label: Command you ran
       description: Paste the command. Remove any token or private data first.
-      placeholder: agent-skill-sync check --repo obra/superpowers --skill brainstorming
+      placeholder: skilos check --repo obra/superpowers --skill brainstorming
     validations:
       required: true
   - type: textarea

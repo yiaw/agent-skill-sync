@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
-.agent-skill-sync-state.json
+.skilos-state.json
 skills.json
 build/
 dist/

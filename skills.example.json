@@ -39,7 +39,7 @@
       "include_references": true
     }
   ],
-  "state_file": ".agent-skill-sync-state.json",
+  "state_file": ".skilos-state.json",
   "targets": [
     {
       "name": "agen-a",

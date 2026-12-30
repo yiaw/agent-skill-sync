@@ -39,9 +39,9 @@ class TestPublishWorkflow(unittest.TestCase):
     def test_panduan_setup_cocok_dengan_workflow(self):
         panduan = RELEASING.read_text(encoding="utf-8")
         for nilai in (
-            "agent-skill-sync-cli",
+            "skilos-cli",
             "yiaw",
-            "agent-skill-sync",
+            "skilos",
             "publish.yml",
             "pypi",
         ):

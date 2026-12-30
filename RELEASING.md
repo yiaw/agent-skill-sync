@@ -1,8 +1,8 @@
-# Releasing agent-skill-sync-cli to PyPI
+# Releasing skilos-cli to PyPI
 
 The package is not on PyPI yet. The distribution name is
-`agent-skill-sync-cli` (the name `agent-skill-sync` already belongs to
-an unrelated project); the console command stays `agent-skill-sync`.
+`skilos-cli` (the name `skilos` already belongs to
+an unrelated project); the console command stays `skilos`.
 
 Publishing uses PyPI Trusted Publishing (OIDC) via
 `.github/workflows/publish.yml`, so no PyPI token is ever stored in
@@ -13,9 +13,9 @@ this repo or in GitHub secrets.
 1. Create a PyPI account and enable two-factor authentication.
 2. On PyPI, open **Account settings → Publishing** and add a *pending
    publisher* with exactly these values:
-   - PyPI project name: `agent-skill-sync-cli`
+   - PyPI project name: `skilos-cli`
    - Owner: `yiaw`
-   - Repository name: `agent-skill-sync`
+   - Repository name: `skilos`
    - Workflow name: `publish.yml`
    - Environment name: `pypi`
 3. In this GitHub repository, open **Settings → Environments** and
@@ -33,8 +33,8 @@ this repo or in GitHub secrets.
 5. Verify from a clean environment:
 
    ```bash
-   pipx install agent-skill-sync-cli
-   agent-skill-sync --version
+   pipx install skilos-cli
+   skilos --version
    ```
 
 If the workflow fails before the upload step, nothing reaches PyPI;

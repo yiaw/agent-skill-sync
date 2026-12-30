@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for trying agent-skill-sync. The most useful contribution right
+Thanks for trying skilos. The most useful contribution right
 now is a first-use report: what you ran, what happened, and which part
 was confusing. Use the issue template in your language
 (`.github/ISSUE_TEMPLATE/first-use-feedback.yml` in English,
@@ -30,7 +30,7 @@ python3 -m unittest discover -s tests -v
 - Keep `check`, `status`, and `sync --dry-run` write-free: they must
   never modify files.
 - Never commit tokens, state files (`skills.json`,
-  `.agent-skill-sync-state.json`), or synced skill content.
+  `.skilos-state.json`), or synced skill content.
 - Small, focused pull requests with the test output in the description
   are easiest to review.
 

@@ -26,12 +26,12 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 
 SAFE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 REPO_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._-]*$")
 PIN_COMMIT = re.compile(r"^[0-9a-fA-F]{40}$")
-USER_AGENT = f"agent-skill-sync/{__version__}"
+USER_AGENT = f"skilos/{__version__}"
 
 
 class SyncError(Exception):
@@ -151,7 +151,7 @@ def load_config(path):
     return {
         "target_dir": targets[0]["path"],
         "targets": targets,
-        "state_file": data.get("state_file", ".agent-skill-sync-state.json"),
+        "state_file": data.get("state_file", ".skilos-state.json"),
         "sources": bersih,
     }
 
@@ -523,7 +523,7 @@ def quick_config(repo, skills, branch="main", skills_path="skills",
     return {
         "target_dir": "custom-skills",
         "targets": [{"name": "default", "path": "custom-skills"}],
-        "state_file": ".agent-skill-sync-state.json",
+        "state_file": ".skilos-state.json",
         "sources": [{
             "repo": repo,
             "branch": branch,
@@ -537,7 +537,7 @@ def quick_config(repo, skills, branch="main", skills_path="skills",
 
 def main(argv=None, fetcher=fetch_bytes, commit_fetcher=latest_commit):
     parser = argparse.ArgumentParser(
-        prog="agent-skill-sync",
+        prog="skilos",
         description="Sinkron skill agen dari repo GitHub ke banyak folder tujuan.",
     )
     parser.add_argument("--version", action="version", version=__version__)

@@ -23,7 +23,7 @@ class TestCiWorkflow(unittest.TestCase):
 
     def test_perintah_tes_dan_cek_cli(self):
         self.assertIn("python -m unittest discover -s tests -v", self.isi)
-        self.assertIn("python agent_skill_sync.py --version", self.isi)
+        self.assertIn("python skilos.py --version", self.isi)
 
     def test_izin_token_minimal_tanpa_rahasia(self):
         self.assertIn("permissions:\n  contents: read", self.isi)

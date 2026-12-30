@@ -7,10 +7,10 @@ DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 CONFIG=${1:-"$DIR/skills.json"}
 PYTHON_BIN=${PYTHON_BIN:-python3}
 
-out=$("$PYTHON_BIN" "$DIR/agent_skill_sync.py" check --config "$CONFIG" 2>&1)
+out=$("$PYTHON_BIN" "$DIR/skilos.py" check --config "$CONFIG" 2>&1)
 code=$?
 case "$code" in
   0) exit 0 ;;
   1) printf '%s\n' "$out"; exit 1 ;;
-  *) printf 'agent-skill-sync gagal cek update:\n%s\n' "$out" >&2; exit 2 ;;
+  *) printf 'skilos gagal cek update:\n%s\n' "$out" >&2; exit 2 ;;
 esac
