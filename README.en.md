@@ -19,12 +19,16 @@ installs the skill, the `check` after it proves it is current.
 
 ## Install
 
-Not on PyPI yet. Install straight from GitHub:
+Install from PyPI with pipx (recommended):
+
+```bash
+pipx install skilos
+```
+
+Alternatively, install the latest version directly from GitHub:
 
 ```bash
 pipx install git+https://github.com/yiaw/skilos
-# or
-pip install git+https://github.com/yiaw/skilos
 skilos --version
 ```
 
