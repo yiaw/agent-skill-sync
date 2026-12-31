@@ -74,6 +74,23 @@ target. See `skills.example.json` for a complete example using
 [obra/superpowers](https://github.com/obra/superpowers) and
 [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop).
 
+## Dogfood
+
+skilos keeps its author's own agent skills in sync. Real output,
+31 Dec 2026, syncing two skills into the live `custom-skills/`
+folder used by the author's agents, then checking again:
+
+```text
+$ skilos sync --repo obra/superpowers --skill brainstorming \
+    --skill writing-plans --target ~/workspace/custom-skills \
+    --include-references
+[tujuan-1] obra/superpowers@main: 2 skill, 2 file (0 baru, 2 berubah,
+0 sama, 0 dihapus), 28014 byte, commit 522986dabe61
+$ skilos check --repo obra/superpowers --skill brainstorming \
+    --skill writing-plans --target ~/workspace/custom-skills
+[tujuan-1] obra/superpowers@main: sudah terbaru (522986dabe61)
+```
+
 ## How it works
 
 1. The latest commit of each source repository is checked through

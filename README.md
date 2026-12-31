@@ -52,6 +52,23 @@ python3 skilos.py sync --repo obra/superpowers \
 
 `--skill` can be repeated; `--branch` and `--skills-path` are configurable.
 
+## Dogfood
+
+skilos keeps its author's own agent skills in sync. Real output,
+31 Dec 2026, syncing two skills into the live `custom-skills/`
+folder used by the author's agents, then checking again:
+
+```text
+$ skilos sync --repo obra/superpowers --skill brainstorming \
+    --skill writing-plans --target ~/workspace/custom-skills \
+    --include-references
+[tujuan-1] obra/superpowers@main: 2 skill, 2 file (0 baru, 2 berubah,
+0 sama, 0 dihapus), 28014 byte, commit 522986dabe61
+$ skilos check --repo obra/superpowers --skill brainstorming \
+    --skill writing-plans --target ~/workspace/custom-skills
+[tujuan-1] obra/superpowers@main: sudah terbaru (522986dabe61)
+```
+
 ## How it works
 
 The tool fetches skill files from the source repo, compares hashes with the local copies, and only writes when content actually changed.
