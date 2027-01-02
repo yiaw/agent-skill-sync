@@ -46,7 +46,7 @@ class TestPublishWorkflow(unittest.TestCase):
             "pypi",
         ):
             self.assertIn(nilai, panduan)
-        self.assertIn("not on PyPI yet", panduan)
+        self.assertIn("on PyPI", panduan)
 
 
 if __name__ == "__main__":

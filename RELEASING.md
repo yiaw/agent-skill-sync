@@ -1,6 +1,6 @@
 # Releasing skilos to PyPI
 
-The package is not on PyPI yet. The distribution name and the
+The package is on PyPI. The distribution name and the
 console command are both `skilos`.
 
 Publishing uses PyPI Trusted Publishing (OIDC) via

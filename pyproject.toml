@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "skilos"
-version = "0.5.0"
+version = "0.5.1"
 description = "Sync AI agent skills from GitHub into many workspaces, with commit pinning, hash verification, and per-target state."
 readme = "README.en.md"
 license = { text = "MIT" }

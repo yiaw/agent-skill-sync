@@ -4,6 +4,12 @@ Semua perubahan penting dicatat di sini. Format mengikuti
 [Keep a Changelog](https://keepachangelog.com/id/1.1.0/), versi mengikuti
 [Semantic Versioning](https://semver.org/lang/id/).
 
+## [0.5.1] - 2027-01-02
+
+### Diperbaiki
+
+- Instruksi instalasi di README menunjuk ke PyPI (`pipx install skilos`), bukan lagi menyatakan paket belum terbit.
+
 ## [0.5.0] - 2026-12-30
 
 ### Diubah
